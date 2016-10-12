@@ -1,12 +1,13 @@
-### English
-* Introuction
-
+## English
+### htcon
+* [file format](./htcon-file-format-EN)
 * Tags
-
+* Attributes
 
 ***
 
-### Spanish
-* Introducción
-
+## Spanish
+### htcon
+* Formato del archivo
 * Tags
+* Atributos
