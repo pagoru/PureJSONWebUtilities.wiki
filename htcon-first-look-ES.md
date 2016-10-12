@@ -14,7 +14,8 @@ Dentro, podemos incluir la sentencia **variables**, solo si queremos crear algun
 {
   "hton" : 
   {
-     "variables" : {
+     "variables" : 
+     {
         ...
      },
      ...
@@ -28,7 +29,8 @@ Necesitarás declarar un nuevo objeto cada vez que quieras añadir un nuevo tag.
 {
   "hton" : 
   {
-     "content" : [
+     "content" : 
+     [
         ...
      ]
   }
