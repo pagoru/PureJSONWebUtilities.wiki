@@ -6,14 +6,14 @@
 * [Variables](./htcon-variables-EN)
 * [Content](./htcon-content-EN)
 
-### son
-* [First look](./son-first-look-EN)
-* [Tag](./son-tag-EN)
-* [Tag attributes](./son-tag-attributes-EN)
-* [Tag selectors](./son-tag-selectors-EN)
-* [Tag children](./son-tag-children-EN)
-* [Variables](./son-variables-EN)
-* [Content](./son-content-EN)
+### osn
+* [First look](./osn-first-look-EN)
+* [Tag](./osn-tag-EN)
+* [Tag attributes](./osn-tag-attributes-EN)
+* [Tag selectors](./osn-tag-selectors-EN)
+* [Tag children](./osn-tag-children-EN)
+* [Variables](./osn-variables-EN)
+* [Content](./osn-content-EN)
 
 ***
 
@@ -25,11 +25,11 @@
 * [Variables](./htcon-variables-ES)
 * [Contenido](./htcon-content-ES)
 
-### son
-* [Primer vistazo](./son-first-look-ES)
-* [Tag](./son-tag-ES)
-* [Atributos del Tag](./son-tag-attributes-ES)
-* [Selectores del Tag](./son-tag-selectors-ES)
-* [Hijos del Tag](./son-tag-children-ES)
-* [Variables](./son-variables-ES)
-* [Contenido](./son-content-ES)
+### osn
+* [Primer vistazo](./osn-first-look-ES)
+* [Tag](./osn-tag-ES)
+* [Atributos del Tag](./osn-tag-attributes-ES)
+* [Selectores del Tag](./osn-tag-selectors-ES)
+* [Hijos del Tag](./osn-tag-children-ES)
+* [Variables](./osn-variables-ES)
+* [Contenido](./osn-content-ES)
