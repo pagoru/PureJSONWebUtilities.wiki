@@ -6,6 +6,6 @@
 ***
 
 ## Introducción
-**Pure _JavaScript Object Notation_ Web Utilities** es una herramienta de desarrollo web en node.js con JSON sencilla.
+**Pure _JavaScript Object Notation_ Web Utilities** es una herramienta sencilla de desarrollo web en node.js con JSON.
 * **HyperText Object Notation** (htcon) - es el formato equivalente en json de html.
 * **StyleSheet Object Notation** (sson) - es el formato equivalente en json de css.
