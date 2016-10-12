@@ -22,7 +22,7 @@ Inside, we can include the statement **variables**, only if we gonna create some
 }
 ```
 
-It's always necessary declare the statement **content**, which contains all the tags (html marks).
+It's always necessary declare the statement **content**, which contains all the tags.
 You need to declare new object every time you need to add new a tag.
 ```JSON
 {
