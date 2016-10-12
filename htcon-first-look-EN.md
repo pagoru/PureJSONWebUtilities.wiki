@@ -14,7 +14,8 @@ Inside, we can include the statement **variables**, only if we gonna create some
 {
   "hton" : 
   {
-     "variables" : {
+     "variables" : 
+     {
         ...
      },
      ...
@@ -28,7 +29,8 @@ You need to declare new object every time you need to add new a tag.
 {
   "hton" : 
   {
-     "content" : [
+     "content" : 
+     [
         ...
      ]
   }
