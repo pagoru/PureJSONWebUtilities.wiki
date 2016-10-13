@@ -1,4 +1,4 @@
-## Empezando con Pure _JavaScript Object Notation_ Web Utilities
+## Primeros pasos con Pure _JavaScript Object Notation_ Web Utilities
 ### Importando la libreria
 Para importar la libreria **PureJSONWebUtilities** en javascript necesitaremos copiar el archivo [parser.js](https://github.com/pagoru/PureJSONWebUtilities/blob/master/project/parser.js) a nuestro directorio del proyecto.
 
