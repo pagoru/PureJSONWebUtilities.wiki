@@ -1,5 +1,5 @@
 ## Español
-* [Programando en nodejs](./coding-ES)
+* [Primeros pasos](./starting-ES)
 
 ### htcon
 * [Primer vistazo](./htcon-first-look-ES)
