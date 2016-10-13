@@ -1,26 +1,7 @@
-## English
-* Importing library
-* Coding with nodejs
-
-### htcon
-* [First look](./htcon-first-look-EN)
-* [Tag](./htcon-tag-EN)
-* [Tag attributes](./htcon-tag-attributes-EN)
-* [Variables](./htcon-variables-EN)
-* [Content](./htcon-content-EN)
-
-### osn
-* [First look](./osn-first-look-EN)
-* [Tag](./osn-tag-EN)
-* [Tag attributes](./osn-tag-attributes-EN)
-* [Tag selectors](./osn-tag-selectors-EN)
-* [Tag children](./osn-tag-children-EN)
-* [Variables](./osn-variables-EN)
-* [Content](./osn-content-EN)
-
-***
-
 ## Español
+* [Importando la libreria](./import-ES)
+* [Programando con nodejs](./coding-ES)
+
 ### htcon
 * [Primer vistazo](./htcon-first-look-ES)
 * [Tag](./htcon-tag-ES)
