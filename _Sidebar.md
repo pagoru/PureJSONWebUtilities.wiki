@@ -1,6 +1,5 @@
 ## Español
-* [Importando la libreria](./import-ES)
-* [Programando con nodejs](./coding-ES)
+* [Programando en nodejs](./coding-ES)
 
 ### htcon
 * [Primer vistazo](./htcon-first-look-ES)
