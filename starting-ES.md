@@ -10,10 +10,27 @@ Una vez importada la libreria, ya podemos empezar a usar sus funciones.
 
 ### Parseando html
 La función _.html_ nos permitirá parsear código **htcon** (en formato de objeto JSON) a html.
+```JSON
+{
+   "content" : [ 
+      { 
+         "tag" : "a" 
+      } 
+   ] 
+}
+```
+Importaremos nuestro archivo **hton** en javascript.
 ```JS
+//Importamos nuestra libreria
 const parser = require('parser.js');
+//Importamos la libreria fs de node.js
+const fs = require('fs');
 
-var json = JSON.parse('{ "content" : [ { "tag" : "a" } ] }');
+//Leeremos el archivo hton en formato JSON anterior
+var file = fs.readFileSync('file.hton')
+//Parseamos el archivo en formato JSON
+var json = JSON.parse(file);
+//Parsearemos con la libreria a html
 var html = parser.html(json);
 ```
 Este será el resultado en html.
