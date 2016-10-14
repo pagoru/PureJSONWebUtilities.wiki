@@ -28,9 +28,9 @@ const fs = require('fs');
 
 //Leeremos el archivo hton en formato JSON anterior
 var file = fs.readFileSync('file.hton')
-//Parseamos el archivo en formato JSON
+//Parseamos el archivo en formato JSON con el objeto de javascript JSON y el metodo parse
 var json = JSON.parse(file);
-//Parsearemos con la libreria a html
+//Parseamos con el metodo html a texto plano
 var html = parser.html(json);
 
 console.log(html);
@@ -65,9 +65,9 @@ const fs = require('fs');
 
 //Leeremos el archivo osn en formato JSON anterior
 var file = fs.readFileSync('file.osn')
-//Parseamos el archivo en formato JSON
+//Parseamos el archivo en formato JSON con el objeto de javascript JSON y el metodo parse
 var json = JSON.parse(file);
-//Parsearemos con la libreria a css
+//Parseamos con el metodo css a texto plano
 var css = parser.css(json);
 
 console.log(css);
