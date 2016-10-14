@@ -1,4 +1,4 @@
-# Primeros pasos
+# Primer vistazo del formato htcon
 ## Creando un archivo htcon
 Un archivo **htcon** usa el formato JSON.
 El archivo htcon solo podrá contener dos sentencias iniciales, **variables** y **content**. La sentencia **content** es obligatoria mientras que la sentencia **variables** es opcional, en función de la necesidad de añadir alguna variable a nuestro proyecto.
