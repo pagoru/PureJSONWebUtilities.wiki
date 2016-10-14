@@ -41,12 +41,31 @@ Este será el resultado en html.
 ### Parseando css
 La función _.css_ nos permitirá parsear código **osn** (en formato de objeto JSON) a css.
 ```JSON
-{ "content" : [ { "tag" : "a", "attributes" : { "color" : "#ccc" } } ] }
+{
+   "content" : 
+   [
+      { 
+         "tag" : "a", 
+         "attributes" : 
+         { 
+            "color" : "#ccc" 
+         } 
+      } 
+   ] 
+}
 ```
+Importaremos nuestro archivo **osn** en javascript.
 ```JS
+//Importamos nuestra libreria
 const parser = require('parser.js');
+//Importamos la libreria fs de node.js
+const fs = require('fs');
 
-var json = JSON.parse('');
+//Leeremos el archivo osn en formato JSON anterior
+var file = fs.readFileSync('file.osn')
+//Parseamos el archivo en formato JSON
+var json = JSON.parse(file);
+//Parsearemos con la libreria a css
 var css = parser.css(json);
 ```
 Este será el resultado en css.
