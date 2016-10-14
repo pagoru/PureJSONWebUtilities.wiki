@@ -1,5 +1,5 @@
-## Primeros pasos con Pure _JavaScript Object Notation_ Web Utilities
-### Importando la libreria
+# Primeros pasos con Pure _JavaScript Object Notation_ Web Utilities
+## Importando la libreria
 Para importar la libreria **PureJSONWebUtilities** en javascript necesitaremos copiar el archivo [parser.js](https://github.com/pagoru/PureJSONWebUtilities/blob/master/project/parser.js) a nuestro directorio del proyecto.
 
 Una vez copiado en nuestro directorio del proyecto, cuando queramos usar nuestra libreria tendremos que importarla.
@@ -8,7 +8,7 @@ const parser = require('parser.js');
 ```
 Una vez importada la libreria, ya podemos empezar a usar sus funciones.
 
-### Parseando html
+## Parseando html
 La función _.html_ nos permitirá parsear código **htcon** (en formato de objeto JSON) a html.
 ```JSON
 {
@@ -40,7 +40,7 @@ Este será el resultado en html.
 </a>
 ```
 
-### Parseando css
+## Parseando css
 La función _.css_ nos permitirá parsear código **osn** (en formato de objeto JSON) a css.
 ```JSON
 {
