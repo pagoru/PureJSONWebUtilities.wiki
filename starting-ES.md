@@ -32,6 +32,8 @@ var file = fs.readFileSync('file.hton')
 var json = JSON.parse(file);
 //Parsearemos con la libreria a html
 var html = parser.html(json);
+
+console.log(html);
 ```
 Este será el resultado en html.
 ```HTML
@@ -67,6 +69,8 @@ var file = fs.readFileSync('file.osn')
 var json = JSON.parse(file);
 //Parsearemos con la libreria a css
 var css = parser.css(json);
+
+console.log(css);
 ```
 Este será el resultado en css.
 ```CSS
