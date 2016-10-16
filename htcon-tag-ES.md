@@ -30,12 +30,15 @@ arriba, almendra, teclado, esquina, publicidad...
 
 
 ## Attributes (Atributos)
-Las sentencias **attributes** solo pueden contener información de texto o un valor númerico. En caso de introducir un valor númerico, el parser siempre añadirá **px** al final.
+Las sentencias **attributes** solo pueden contener información de texto o un valor númerico. En caso de introducir un valor númerico, el parser siempre añadirá **px** al final para identificar que nos estamos refiriendo a pixeles.
+
+En caso de querer especificar una unidad por defecto a los valores númericos, añadiremos la sentencia **default-unit** entre nuestros atributos.
 ```JSON
 ...
 {
    "tag" : "a",
    "attributes" : {
+      "default-unit" : "%",
       "href" : "https://example.com",
       "height" : 8
    },
@@ -44,7 +47,7 @@ Las sentencias **attributes** solo pueden contener información de texto o un va
 ...
 ```
 ```HTML
-<a href="https://example.com" height="8px">Hola mundo!</a>
+<a href="https://example.com" height="8%">Hola mundo!</a>
 ```
 El atributo **style** puede contener más atributos dentro que solo podrán contener texto o un valor númerico.
 ```JSON
